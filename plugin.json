@@ -10,7 +10,7 @@
     "component": "./NiriWindowsLauncher.qml",
     "settings": "./NiriWindowsSettings.qml",
     "trigger": "!",
-    "requires_dms": ">0.1.18",
+    "requires_dms": ">=2.0.0",
     "permissions": [
         "settings_read",
         "settings_write"
